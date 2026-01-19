@@ -7,6 +7,7 @@ function Dropdown({ title, content, className }) {
   return (
     // Affichage du dropdown
     <div className={`dropdown ${isOpen ? "dropdown--opened" : ""}`}>
+      {/* Affichage du titre et de la flèche d'ouverture/fermeture */}
       <button className={`dropdown__button ${className || ""}`}>
         {title}
         <img
@@ -15,6 +16,7 @@ function Dropdown({ title, content, className }) {
           onClick={() => setIsOpen(!isOpen)}
         ></img>
       </button>
+      {/* Affichage du contenu */}
       <div className="dropdown__panel">
         <div className="dropdown__content">{content}</div>
       </div>
