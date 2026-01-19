@@ -39,27 +39,35 @@
     transition: all 0.7s;
   }
   &__content {
-    padding: 20px 0px;
+    padding: 20px 20px;
     font-size: 1.125rem;
     color: $black;
+
+    // position initiale du texte afin d'observer une descente sur l'animation
     transform: translateY(-100px);
     transition: transform 0.7s;
+
     @media (max-width: 800px) {
       font-size: 0.75rem;
     }
   }
   &__icon {
+    // position initiale de la flèche
     transform: rotate(0deg);
     transition: transform 0.7s;
   }
+  // Animation à l'ouverture/fermeture du dropdown
   &--opened {
+    // adaptation de la hauteur du contenu
     .dropdown__panel {
       max-height: 250px;
       opacity: 1;
     }
+    // descente du texte du contenu
     .dropdown__content {
       transform: translateY(0);
     }
+    // rotation de la flèche
     .dropdown__icon {
       transform: rotate(-180deg);
     }
